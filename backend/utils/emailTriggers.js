@@ -7,15 +7,16 @@
 //  key   → intern status stored in the database
 //  value → email template name used by emailService.js
 
-const TRIGGER_MAP = {
+const TRIGGER_MAP = Object.freeze({
   application_received : "applicationReceivedEmail",
   profile_pending      : "profileCreationEmail",
+  profile_creation     : "profileCreationEmail",
   interview_scheduled  : "interviewScheduleEmail",
   selected             : "selectionEmail",
   rejected             : "rejectionEmail",
   offer_generated      : "offerLetterEmail",
   onboarding_pending   : "onboardingPendingEmail",
-};
+});
 
 /**
  * Returns the email template name for a given intern status.
